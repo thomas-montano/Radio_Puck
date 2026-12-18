@@ -5,4 +5,8 @@ Small STM32 based ethernet connected radio puck capable of full duplex transmit 
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
+Copyright (c) 2025 Thomas Montano
+
+- Firmware (`Software/`): MIT, see [LICENSE-MIT](LICENSE-MIT).
+- Hardware design (`Hardware/`) and everything else in this repo: CERN-OHL-P-2.0, see [LICENSE-CERN-OHL-P](LICENSE-CERN-OHL-P).
+- Exception: `Hardware/Libraries/` holds vendor-supplied part symbols, footprints and 3D models, which stay under their original terms.
