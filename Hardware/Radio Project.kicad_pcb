@@ -3615,13 +3615,13 @@
 	(footprint "Inductor_SMD:L_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "167914e7-8fa7-4cf8-8341-4c20d9d96bfc")
-		(at 185.75 75)
+		(at 185.75 76 90)
 		(descr "Inductor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator")
 		(tags "inductor")
 		(property "Reference" "L15"
-			(at 0 -1.17 0)
+			(at 0 -1.17 90)
 			(layer "F.SilkS")
-			(uuid "78bee44d-c467-43c2-98d7-7cf2adb4f3d0")
+			(uuid "df3ebb12-d38c-41eb-8b4e-f5d11f25e6af")
 			(effects
 				(font
 					(size 1 1)
@@ -3630,9 +3630,9 @@
 			)
 		)
 		(property "Value" "11nH"
-			(at 0 1.17 0)
+			(at 0 1.17 90)
 			(layer "F.Fab")
-			(uuid "12169a45-60f5-464c-9166-87c556b43e29")
+			(uuid "23c10b95-c39e-451d-8af8-eb5811054155")
 			(effects
 				(font
 					(size 1 1)
@@ -3641,10 +3641,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "36e801b1-7f45-48c7-a5dc-143cc4a27c4e")
+			(uuid "d8f9288f-a6b1-4551-bc07-280e7fb68258")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3653,10 +3653,10 @@
 			)
 		)
 		(property "Description" "Inductor"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ec4fafb4-1ce6-43f9-ae6a-577ef6d7868f")
+			(uuid "8e9e65b6-a20e-4184-bdb6-7c38aa47fa61")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3677,26 +3677,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.93 -0.47)
-			(end 0.93 -0.47)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "bcbee437-17c1-4122-b749-1166967debf5")
-		)
-		(fp_line
-			(start -0.93 0.47)
-			(end -0.93 -0.47)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "9fa7e697-c162-44ba-882e-9b25247b860c")
-		)
-		(fp_line
 			(start 0.93 -0.47)
 			(end 0.93 0.47)
 			(stroke
@@ -3705,6 +3685,16 @@
 			)
 			(layer "F.CrtYd")
 			(uuid "a7a015be-cb36-47e3-9178-8794a11d2fbf")
+		)
+		(fp_line
+			(start -0.93 -0.47)
+			(end 0.93 -0.47)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "bcbee437-17c1-4122-b749-1166967debf5")
 		)
 		(fp_line
 			(start 0.93 0.47)
@@ -3717,24 +3707,14 @@
 			(uuid "237783a9-0326-493a-9ba4-aff1a589a9e6")
 		)
 		(fp_line
-			(start -0.5 -0.25)
-			(end 0.5 -0.25)
+			(start -0.93 0.47)
+			(end -0.93 -0.47)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "F.Fab")
-			(uuid "a1f5b774-79b0-4fae-a055-14b094d12562")
-		)
-		(fp_line
-			(start -0.5 0.25)
-			(end -0.5 -0.25)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "70b27172-51d2-4865-bed5-e37107765b95")
+			(layer "F.CrtYd")
+			(uuid "9fa7e697-c162-44ba-882e-9b25247b860c")
 		)
 		(fp_line
 			(start 0.5 -0.25)
@@ -3747,6 +3727,16 @@
 			(uuid "e02a58b1-6995-4f96-a2ab-0b60d6a821d3")
 		)
 		(fp_line
+			(start -0.5 -0.25)
+			(end 0.5 -0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a1f5b774-79b0-4fae-a055-14b094d12562")
+		)
+		(fp_line
 			(start 0.5 0.25)
 			(end -0.5 0.25)
 			(stroke
@@ -3756,8 +3746,18 @@
 			(layer "F.Fab")
 			(uuid "033dc3bd-496b-4d73-b4b2-c2a83ba53082")
 		)
+		(fp_line
+			(start -0.5 0.25)
+			(end -0.5 -0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "70b27172-51d2-4865-bed5-e37107765b95")
+		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "e55ad3c7-ca72-475e-b343-3baf53189144")
 			(effects
@@ -3768,7 +3768,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.485 0)
+			(at -0.485 0 90)
 			(size 0.59 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -3778,7 +3778,7 @@
 			(uuid "7a0cb3fc-28d4-44b3-8827-47ba301d825b")
 		)
 		(pad "2" smd roundrect
-			(at 0.485 0)
+			(at 0.485 0 90)
 			(size 0.59 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -13264,7 +13264,7 @@
 	(footprint "Inductor_SMD:L_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "5816a077-aace-4a12-a9c7-7401c211f0bf")
-		(at 185.75 85.3)
+		(at 185.75 89 180)
 		(descr "Inductor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator")
 		(tags "inductor")
 		(property "Reference" "L14"
@@ -13326,24 +13326,14 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.93 -0.47)
-			(end 0.93 -0.47)
+			(start 0.93 0.47)
+			(end -0.93 0.47)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "dcb03b49-18a8-4893-98c4-1f7a8005bf89")
-		)
-		(fp_line
-			(start -0.93 0.47)
-			(end -0.93 -0.47)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "3c63dbda-ef03-4368-a14a-3c96a19754a8")
+			(uuid "16beade0-a28f-441b-9140-75d05822182e")
 		)
 		(fp_line
 			(start 0.93 -0.47)
@@ -13356,34 +13346,34 @@
 			(uuid "d9e811c4-18ee-4988-a461-f82253f243d9")
 		)
 		(fp_line
-			(start 0.93 0.47)
-			(end -0.93 0.47)
+			(start -0.93 0.47)
+			(end -0.93 -0.47)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "16beade0-a28f-441b-9140-75d05822182e")
+			(uuid "3c63dbda-ef03-4368-a14a-3c96a19754a8")
 		)
 		(fp_line
-			(start -0.5 -0.25)
-			(end 0.5 -0.25)
+			(start -0.93 -0.47)
+			(end 0.93 -0.47)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "dcb03b49-18a8-4893-98c4-1f7a8005bf89")
+		)
+		(fp_line
+			(start 0.5 0.25)
+			(end -0.5 0.25)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "817173d6-a984-4487-b669-59a99005bd16")
-		)
-		(fp_line
-			(start -0.5 0.25)
-			(end -0.5 -0.25)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "b3e367a2-8d51-476f-95e3-595d0dfac978")
+			(uuid "09729ba6-2782-4866-9aa8-ae50591ceaa6")
 		)
 		(fp_line
 			(start 0.5 -0.25)
@@ -13396,14 +13386,24 @@
 			(uuid "6e07b62f-e4c9-4f5e-9ad3-7cf96105d4d7")
 		)
 		(fp_line
-			(start 0.5 0.25)
-			(end -0.5 0.25)
+			(start -0.5 0.25)
+			(end -0.5 -0.25)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "09729ba6-2782-4866-9aa8-ae50591ceaa6")
+			(uuid "b3e367a2-8d51-476f-95e3-595d0dfac978")
+		)
+		(fp_line
+			(start -0.5 -0.25)
+			(end 0.5 -0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "817173d6-a984-4487-b669-59a99005bd16")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 0 0)
@@ -13417,7 +13417,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.485 0)
+			(at -0.485 0 180)
 			(size 0.59 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -13427,7 +13427,7 @@
 			(uuid "16d7c6c9-3676-4b3e-9ac0-b55d20973ff8")
 		)
 		(pad "2" smd roundrect
-			(at 0.485 0)
+			(at 0.485 0 180)
 			(size 0.59 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -23039,7 +23039,7 @@
 			(at -5.5 1.5 0)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "2a53ba5b-d0a2-47fe-9805-24e8a9781cc2")
+			(uuid "6f7f9091-944f-4fd0-bbb5-3555fedb7a16")
 			(effects
 				(font
 					(size 1 1)
@@ -23051,7 +23051,7 @@
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
-			(uuid "76180805-d602-4e45-8ddf-c0bf5d268f99")
+			(uuid "d218c6e8-8fa5-43c1-b66a-0e174aa5f094")
 			(effects
 				(font
 					(size 1 1)
@@ -23063,7 +23063,7 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a4ce7008-3567-4c3c-8644-93d3ef8dfc99")
+			(uuid "9b665797-3ac1-4928-8cde-9d79b5f0c95e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23075,7 +23075,7 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ce928099-4b0a-4530-8f02-246bcbca4fad")
+			(uuid "f74c4d19-b2aa-42ef-b128-38df8791ba5f")
 			(effects
 				(font
 					(size 1.27 1.27)
