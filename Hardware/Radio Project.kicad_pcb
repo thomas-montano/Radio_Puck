@@ -42669,7 +42669,7 @@
 		(layer "Edge.Cuts")
 		(uuid "0b862773-12a3-459b-99d7-6a474e7ca889")
 	)
-	(gr_text "Ethernet RF Transceiver Board\nN8JQ"
+	(gr_text "Radio Puck\nN8JQ"
 		(at 113.25 113.25 0)
 		(layer "F.SilkS")
 		(uuid "0cb207c9-49c0-4345-9886-bf67584703e8")

@@ -5,7 +5,7 @@
 	(uuid "ca6389fe-9846-40e3-87a4-456cfcfc0777")
 	(paper "A4")
 	(title_block
-		(title "RF Puck")
+		(title "Radio Puck")
 		(date "2025-06-22")
 		(rev "1")
 		(company "Thomas Montano")

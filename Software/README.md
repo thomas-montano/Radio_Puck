@@ -27,8 +27,6 @@ The current firmware runs an LED chaser across LED1..LED8 and logs `tick`.
 
 * SW1-1 OFF (BOOT0 high, R32 pull-up) boots the ROM bootloader instead of
   the firmware.
-* MDIO (PA2) has no pull-up; the DP83822 expects one (~1.5-2.2 kΩ). Until
-  then, enable the STM32's internal pull-up on PA2 when bringing up Ethernet.
 * The DP83822 gets its 25 MHz clock from MCO1 (PA8), so MCO1 must be set to
   output HSE before the PHY is released from reset (PC0).
 * The radio TCXOs are 30 MHz; use TCXO mode in POWER_UP / the WDS config.
